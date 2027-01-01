@@ -95,4 +95,4 @@ jobs:
       - name: Checkout Code
         uses: actions/checkout@v4
       - name: Run Dependency Review
-        uses: actions/dependency-review-action@v4
+        uses: actions/dependency-review-action@v5

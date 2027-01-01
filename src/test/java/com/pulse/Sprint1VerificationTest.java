@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 package com.pulse;
 
 import com.pulse.boundary.AuthResource;

@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 package com.pulse.control;
 
 import com.pulse.boundary.dto.BatchStreamIngestRequest;
@@ -25,7 +26,7 @@ class StreamIngestionServiceTest {
 
     @BeforeEach
     void setUp() {
-        mockProducer = new MockProducer<>(true, new StringSerializer(), new ByteArraySerializer());
+        mockProducer = new MockProducer<>(true, null, new StringSerializer(), new ByteArraySerializer());
         service = new StreamIngestionService(mockProducer, "rules.input");
     }
 

@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
 package com.pulse.boundary;
 
 import com.pulse.boundary.dto.CacheInvalidateRequest;

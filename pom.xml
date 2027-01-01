@@ -91,7 +91,7 @@
         <dependency>
             <groupId>org.ow2.asm</groupId>
             <artifactId>asm</artifactId>
-            <version>9.6</version>
+            <version>9.11.1</version>
         </dependency>
 
         <!-- Redis Client for L4 Distributed Cache -->

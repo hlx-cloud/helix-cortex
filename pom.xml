@@ -18,7 +18,7 @@
         <wildfly-plugin.version>4.2.2.Final</wildfly-plugin.version>
         <helix.version>1.0.0-SNAPSHOT</helix.version>
         <junit-jupiter.version>5.10.2</junit-jupiter.version>
-        <assertj.version>3.25.3</assertj.version>
+        <assertj.version>3.27.7</assertj.version>
         <mockito.version>5.11.0</mockito.version>
     </properties>
 

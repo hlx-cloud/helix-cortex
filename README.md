@@ -4,7 +4,7 @@
   <p><strong>A cloud-native supervisory API, asynchronous bytecode analyzer, and live JVM observability platform wrapping the Helix engine core.</strong></p>
 
   <p>
-    <a href="https://github.com/7amo10/helix-cortex/actions"><img src="https://img.shields.io/badge/build-passing-brightgreen.svg" alt="Build Status"/></a>
+    <a href="https://github.com/hlx-cloud/helix-cortex/actions"><img src="https://img.shields.io/badge/build-passing-brightgreen.svg" alt="Build Status"/></a>
     <a href="https://jdk.java.net/17/"><img src="https://img.shields.io/badge/JDK-17%2B-blue.svg" alt="Java Version"/></a>
     <a href="https://jakarta.ee/specifications/platform/10/"><img src="https://img.shields.io/badge/Jakarta%20EE-10.0.0-orange.svg" alt="Jakarta EE 10"/></a>
     <a href="https://www.wildfly.org/"><img src="https://img.shields.io/badge/WildFly-31.0.0.Final-blue.svg" alt="WildFly 31"/></a>
@@ -17,7 +17,7 @@
 
 ## Executive Summary
 
-`helix-cortex` (derived from "cerebral cortex" the intelligent supervisory outer layer) is an enterprise Jakarta EE 10 microservice that serves as the cloud-connected supervisory platform for the broader **Helix ecosystem**. While [helix-jvm-engine](https://github.com/7amo10/helix-jvm-engine) provides the raw execution core, classloader isolation, and low-level bytecode compilation (>120,000 ops/sec), **`helix-cortex` delivers the distributed enterprise supervisory tier as a connected service**.
+`helix-cortex` (derived from "cerebral cortex" the intelligent supervisory outer layer) is an enterprise Jakarta EE 10 microservice that serves as the cloud-connected supervisory platform for the broader **Helix ecosystem**. While [helix-jvm-engine](https://github.com/hlx-cloud/helix-jvm-engine) provides the raw execution core, classloader isolation, and low-level bytecode compilation (>120,000 ops/sec), **`helix-cortex` delivers the distributed enterprise supervisory tier as a connected service**.
 
 By connecting to `helix-cortex`, developers and enterprise client applications can harness the power of Helix without embedding engine binaries or managing runtime classloaders directly:
 - **Stateless Cloud Integration:** Exposes rule compilation, execution, and bytecode inspection via standard HTTP/REST with HMAC-SHA256 JWT bearer authentication.
@@ -163,7 +163,7 @@ The service exposes 13 REST API endpoints under `/api/v1`:
 Clone the repository and package the WAR:
 
 ```bash
-git clone https://github.com/7amo10/helix-cortex.git
+git clone https://github.com/hlx-cloud/helix-cortex.git
 cd helix-cortex
 mvn clean package -DskipTests
 ```

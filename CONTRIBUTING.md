@@ -20,7 +20,7 @@ Please maintain a professional, courteous, and constructive environment in all i
 - **Version Control:** Git.
 
 ### 2. Fork and Branching Model
-- Fork the official repository `7amo10/helix-cortex`.
+- Fork the official repository `hlx-cloud/helix-cortex`.
 - Create a feature or bugfix branch off `develop`:
   ```bash
   git checkout develop

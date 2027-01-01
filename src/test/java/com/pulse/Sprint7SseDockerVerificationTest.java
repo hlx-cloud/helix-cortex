@@ -173,7 +173,7 @@ class Sprint7SseDockerVerificationTest {
         L4RedisRuleCache sharedL4Cache = new L4RedisRuleCache(redisConfig);
 
         // Shared Kafka Topics: 'rules.input' and 'rules.results'
-        MockProducer<String, byte[]> sharedKafkaProducer = new MockProducer<>(true, new StringSerializer(), new ByteArraySerializer());
+        MockProducer<String, byte[]> sharedKafkaProducer = new MockProducer<>(true, null, new StringSerializer(), new ByteArraySerializer());
         MockConsumer<String, byte[]> sharedKafkaConsumer = new MockConsumer<>(OffsetResetStrategy.EARLIEST);
 
         TopicPartition resultsPartition = new TopicPartition("rules.results", 0);

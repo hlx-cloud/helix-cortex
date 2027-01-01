@@ -109,7 +109,7 @@ class Sprint6KafkaStreamingVerificationTest {
     @SuppressWarnings("unchecked")
     void testEndToEndIngestionPipeline() throws Exception {
         // Step 1: Initialize REST Ingestion Service with MockProducer
-        MockProducer<String, byte[]> ingressProducer = new MockProducer<>(true, new StringSerializer(), new ByteArraySerializer());
+        MockProducer<String, byte[]> ingressProducer = new MockProducer<>(true, null, new StringSerializer(), new ByteArraySerializer());
         StreamIngestionService ingestionService = new StreamIngestionService(ingressProducer, "rules.input");
 
         SecurityContext securityContext = mock(SecurityContext.class);
@@ -144,7 +144,7 @@ class Sprint6KafkaStreamingVerificationTest {
 
         // Step 2: Worker evaluation: KafkaStreamEngine consumes from 'rules.input', evaluates rule, publishes to 'rules.results'
         MockConsumer<String, byte[]> workerConsumer = new MockConsumer<>(OffsetResetStrategy.EARLIEST);
-        MockProducer<String, byte[]> workerProducer = new MockProducer<>(true, new StringSerializer(), new ByteArraySerializer());
+        MockProducer<String, byte[]> workerProducer = new MockProducer<>(true, null, new StringSerializer(), new ByteArraySerializer());
 
         TopicPartition inputPartition = new TopicPartition("rules.input", 0);
         workerConsumer.updateBeginningOffsets(Map.of(inputPartition, 0L));
@@ -249,7 +249,7 @@ class Sprint6KafkaStreamingVerificationTest {
     @DisplayName("Acceptance Criteria 2: Zero dropped records under 5,000 requests/sec synthetic load test")
     void testZeroDroppedRecordsUnderHighThroughputLoad() throws Exception {
         int totalRequests = 5000;
-        MockProducer<String, byte[]> loadProducer = new MockProducer<>(true, new StringSerializer(), new ByteArraySerializer());
+        MockProducer<String, byte[]> loadProducer = new MockProducer<>(true, null, new StringSerializer(), new ByteArraySerializer());
         StreamIngestionService ingestionService = new StreamIngestionService(loadProducer, "rules.input");
 
         int threadCount = 20;
